@@ -6,7 +6,7 @@ yt-dlp --extract-audio --audio-format mp3 https://youtu.be/aqz-KE-bpKQ
 ```
 The following command downloads an mp3 file from the video.
 
-`yt-dlp` supports lots of options. You can see the full list [here](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#general-options).
+`yt-dlp` supports lots of options. The supported options are listed [here](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#general-options).
 
 You can add your custom options, which will be used when downloading files. They will override the options set by the program.
 
