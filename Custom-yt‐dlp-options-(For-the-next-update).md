@@ -10,4 +10,4 @@ The following command downloads an mp3 file from the video.
 
 You can add your custom options, which will be used when downloading files. They will override the options set by the program.
 
-<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/451be3b2-d903-43c2-8b27-1449280a21f9" />
+<img width="710" height="200" alt="image" src="https://github.com/user-attachments/assets/7ce3638f-9df2-4b8e-a11a-aaecbd2b0f16" />
