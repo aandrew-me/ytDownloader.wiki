@@ -43,7 +43,7 @@ If browser import does not work or you prefer manual control, you can paste **Ne
 1. Open **Preferences** $\rightarrow$ **Select cookies source** $\rightarrow$ **File (Netscape format)**.
 2. Click **+ Add Cookie Block**.
 3. Paste your Netscape formatted cookie text into the text area.
-4. ytDownloader automatically detects the target domains (e.g., `🌐 youtube.com`) and saves your cookies securely to `cookies.txt`.
+4. ytDownloader saves your cookies and uses them later when downloading files.
 5. You can add multiple separate blocks for different websites or accounts and easily remove any block with the **Remove** button.
 
 ---
